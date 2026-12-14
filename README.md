@@ -18,7 +18,7 @@ the location, units and time format already set in OpenSky's `opensky.json`.
 Install OpenSky first. Then, the same way as OpenSky's own installer:
 
 ```bash
-git clone <this repo> ~/opensky-weather
+git clone https://github.com/marc524/OpenSky-WeatherPage.git ~/opensky-weather
 cd ~/opensky-weather && ./install.sh
 ```
 
