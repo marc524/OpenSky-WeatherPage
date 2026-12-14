@@ -1,0 +1,11 @@
+{
+  "_readme": "Settings for the Weather page (MMM-OpenSky-Weather). Copy to OpenSky's config folder as weather.json. Changes show at the next refresh or a browser reload; label/after/enabled need a restart. Location, units and time format come from opensky.json.",
+  "label": "Weather",
+  "after": "wordgame",
+  "hours": 12,
+  "days": 8,
+  "sections": ["now", "hourly", "daily", "cities"],
+  "details": ["feelsLike", "wind", "humidity", "rain", "sunrise", "sunset"],
+  "cities": [],
+  "refreshMinutes": 15
+}
